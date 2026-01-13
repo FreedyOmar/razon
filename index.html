@@ -28,7 +28,7 @@ body {
     max-width: 720px;
     margin: 100px auto;
     padding: 40px;
-    transition: opacity 4s;
+    transition: opacity 6s;
 }
 
 #intro {
@@ -181,7 +181,7 @@ let char = 0;
 function escribir() {
     if (linea >= mensaje.length) {
         cursor.remove();
-        setTimeout(desvanecerTodo, 3000);
+        setTimeout(desvanecerTodo, 10000);
         return;
     }
 
@@ -238,3 +238,4 @@ for (let i = 0; i < 120; i++) {
 
 </body>
 </html>
+
